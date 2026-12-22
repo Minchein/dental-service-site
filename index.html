@@ -90,8 +90,8 @@ nav .btn{min-height:44px;padding:0 18px;font-size:15px}
 .brand .note{position:relative;margin:28px 0 0;color:var(--mute)}
 
 /* clients */
-.cl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
-.cl>div{display:flex;flex-direction:column;gap:18px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:var(--shadow)}
+.cl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.cl>div{display:flex;flex-direction:column;gap:18px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow)}
 .cl .lg{height:72px;display:flex;align-items:center;flex:none}
 .cl .lg img{display:block;max-width:150px;max-height:72px}
 .cl .lg i{width:64px;height:64px;border-radius:18px;background:#f3e6d8;color:var(--teal);display:grid;place-items:center;font-style:normal;font-weight:800;font-size:20px}
@@ -122,7 +122,7 @@ nav .btn{min-height:44px;padding:0 18px;font-size:15px}
 footer{padding:28px max(5vw,16px);color:var(--mute);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
-@media(max-width:1100px){.nums div{display:block}.nums b{display:block;margin-bottom:8px}}
+@media(max-width:1150px){.cl{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:1100px){.nums div{display:block}.nums b{display:block;margin-bottom:8px}}
 @media(max-width:900px){.hero .top,.cbox{grid-template-columns:minmax(0,1fr)}nav .links a,nav .links a:not(.btn){display:none}}
 .bar{display:none}
 .lang{display:flex;gap:2px;background:var(--line);border-radius:999px;padding:3px;margin-left:8px}
@@ -133,7 +133,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .hero h1{font-size:clamp(27px,8vw,40px)}.phone{font-size:28px}
 .nums div{display:block;padding:14px 10px;font-size:13px;border-radius:16px}.nums b{display:block;margin-bottom:6px;font-size:24px}.hero .nums{gap:8px}
 .scene{border-radius:24px;padding:0 8px 4px}.head{margin-bottom:24px;gap:12px}
-.svc>div,.bl>div{padding:22px}.cl{gap:10px}.cl>div{padding:16px;flex-direction:row;align-items:center;gap:16px}.cl .lg{width:96px;justify-content:center}.cl .lg img{max-width:96px;max-height:64px}.cl p{margin-bottom:10px}
+.svc>div,.bl>div{padding:22px}.cl{grid-template-columns:minmax(0,1fr);gap:10px}.cl>div{padding:16px;flex-direction:row;align-items:center;gap:16px}.cl .lg{width:96px;justify-content:center}.cl .lg img{max-width:96px;max-height:64px}.cl p{margin-bottom:10px}
 .steps{gap:0}.steps>div{padding:0 0 24px 40px}.steps>div::before{top:10px;bottom:-10px;left:9px;right:auto;width:2px;height:auto}.steps>div:last-child::before{display:none}.steps>div::after{top:0}
 .bar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;inset:auto 0 0;z-index:6;padding:10px 16px;background:#fffffff2;border-top:1px solid var(--line)}.bar .btn{justify-content:center;padding:0 12px}
 footer{padding-bottom:104px}}
@@ -302,7 +302,7 @@ footer{padding-bottom:104px}}
   const icons=["wrench","cal","tooth","plug","people","plan"];
   const brands=[["Planmeca","ProMax","Compact i Classic"],["Dentsply Sirona","Axeos","Axano"],["Dürr Dental","VistaScan","VistaSoft"]];
   /* logo file, or initials where there is no logo yet; same order as cl */
-  const logos=["kids-smile.png","white-story.svg","DM","ai-medicus.webp","DD","NS","Д","kristall-32.png","sattarkulovich.png"];
+  const logos=["kids-smile.png","white-story.svg","dental-medicus.webp","ai-medicus.webp","DD","NS","dinastiya.png","kristall-32.png","sattarkulovich.png","doctor-gulzat.png"];
   const T={
     ru:{
       name:"Тимур Турдиев",nav_s:"Услуги",nav_b:"Оборудование",nav_p:"Как я работаю",cta:"Вызвать инженера",
@@ -314,7 +314,7 @@ footer{padding-bottom:104px}}
       br_p:"Бренды и модели, по которым я прошёл заводское обучение у производителей.",
       br_n:"Работаю и с другим оборудованием — напишите модель, и я скажу, смогу ли помочь.",
       cl_h:"С кем я сотрудничаю",cl_p:"Клиники, которые доверяют мне своё оборудование долгие годы.",
-      cl:[["Kids Smile","Сеть клиник","Алматы"],["White Story","Сеть клиник","Алматы"],["Dental Medicus","Центр цифровой стоматологии","Алматы"],["Ай-Медикус","Сеть ЛОР-центров","Алматы"],["Danial Dent","Клиника","Алматы"],["NS Medical","Международный ЛОР-центр","Алматы"],["Династия","Клиника","Шымкент"],["Kristall 32","Клиника","Шымкент"],["Dr. Sattarkulovich","Цифровая стоматологическая клиника"]],
+      cl:[["Kids Smile","Сеть клиник","Алматы"],["White Story","Сеть клиник","Алматы"],["Dental Medicus","Центр цифровой стоматологии","Алматы"],["Ай-Медикус","Сеть ЛОР-центров","Алматы"],["Danial Dent","Клиника","Алматы"],["NS Medical","Международный ЛОР-центр","Алматы"],["Династия","Клиника","Шымкент"],["Kristall 32","Клиника","Шымкент"],["Dr. Sattarkulovich","Цифровая стоматологическая клиника","Шымкент"],["Riverside (Doctor Gulzat)","Клиника","Кокшетау"]],
       pr_p:"Понятный порядок — вы всегда знаете, что происходит с вашей техникой.",
       ct_h:"Сломалось оборудование?",
       ct_p:"Опишите, какая техника и что случилось — отвечу и подскажу, что делать дальше. Можно прислать фото или видео неисправности.",
@@ -339,7 +339,7 @@ footer{padding-bottom:104px}}
       br_p:"Brands and models I have been factory-trained on by the manufacturers.",
       br_n:"I also work with other equipment — send me the model and I'll tell you if I can help.",
       cl_h:"Clinics I work with",cl_p:"Clinics that have trusted me with their equipment for many years.",
-      cl:[["Kids Smile","Clinic network","Almaty"],["White Story","Clinic network","Almaty"],["Dental Medicus","Digital dentistry center","Almaty"],["Ai Medicus","ENT center network","Almaty"],["Danial Dent","Clinic","Almaty"],["NS Medical","International ENT center","Almaty"],["Dinastiya","Clinic","Shymkent"],["Kristall 32","Clinic","Shymkent"],["Dr. Sattarkulovich","Digital dental clinic"]],
+      cl:[["Kids Smile","Clinic network","Almaty"],["White Story","Clinic network","Almaty"],["Dental Medicus","Digital dentistry center","Almaty"],["Ai Medicus","ENT center network","Almaty"],["Danial Dent","Clinic","Almaty"],["NS Medical","International ENT center","Almaty"],["Dinastiya","Clinic","Shymkent"],["Kristall 32","Clinic","Shymkent"],["Dr. Sattarkulovich","Digital dental clinic","Shymkent"],["Riverside (Doctor Gulzat)","Clinic","Kokshetau"]],
       pr_p:"A clear process — you always know what is happening with your equipment.",
       ct_h:"Equipment broken?",
       ct_p:"Tell me what equipment it is and what happened — I'll reply and advise on next steps. Feel free to send a photo or video of the fault.",
@@ -364,7 +364,7 @@ footer{padding-bottom:104px}}
       br_p:"Мен өндірушілердің оқуынан өткен брендтер мен модельдер.",
       br_n:"Басқа жабдықпен де жұмыс істеймін — моделін жазыңыз, көмектесе алатын-алмайтынымды айтамын.",
       cl_h:"Кімдермен жұмыс істеймін",cl_p:"Көп жылдан бері жабдығын маған сеніп тапсыратын клиникалар.",
-      cl:[["Kids Smile","Клиникалар желісі","Алматы"],["White Story","Клиникалар желісі","Алматы"],["Dental Medicus","Цифрлық стоматология орталығы","Алматы"],["Ай-Медикус","ЛОР орталықтарының желісі","Алматы"],["Danial Dent","Клиника","Алматы"],["NS Medical","Халықаралық ЛОР орталығы","Алматы"],["Династия","Клиника","Шымкент"],["Kristall 32","Клиника","Шымкент"],["Dr. Sattarkulovich","Цифрлық стоматологиялық клиника"]],
+      cl:[["Kids Smile","Клиникалар желісі","Алматы"],["White Story","Клиникалар желісі","Алматы"],["Dental Medicus","Цифрлық стоматология орталығы","Алматы"],["Ай-Медикус","ЛОР орталықтарының желісі","Алматы"],["Danial Dent","Клиника","Алматы"],["NS Medical","Халықаралық ЛОР орталығы","Алматы"],["Династия","Клиника","Шымкент"],["Kristall 32","Клиника","Шымкент"],["Dr. Sattarkulovich","Цифрлық стоматологиялық клиника","Шымкент"],["Riverside (Doctor Gulzat)","Клиника","Көкшетау"]],
       pr_p:"Түсінікті тәртіп — техникаңызбен не болып жатқанын әрқашан білесіз.",
       ct_h:"Жабдық бұзылды ма?",
       ct_p:"Қандай техника екенін және не болғанын жазыңыз — жауап беріп, әрі қарай не істеу керегін айтамын. Ақаудың фотосын немесе видеосын жіберуге болады.",
